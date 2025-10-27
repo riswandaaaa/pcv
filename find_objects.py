@@ -4,7 +4,7 @@ import numpy as np
 def find_tomato(image_path):
     img = cv2.imread(image_path)
     if img is None:
-        print("❌ Gagal memuat gambar.")
+        print(" Gagal memuat gambar.")
         return
 
     hsv = cv2.cvtColor(img, cv2.COLOR_BGR2HSV)
